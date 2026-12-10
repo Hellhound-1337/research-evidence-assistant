@@ -1,0 +1,27 @@
+[
+  {
+    "id": "east-inspections",
+    "metric": "inspection_interval",
+    "scope": "east_ferry"
+  },
+  {
+    "id": "east-trial",
+    "metric": "trial_duration",
+    "scope": "east_ferry"
+  },
+  {
+    "id": "east-capacity",
+    "metric": "daily_capacity",
+    "scope": "east_ferry"
+  },
+  {
+    "id": "west-capacity",
+    "metric": "daily_capacity",
+    "scope": "west_ferry"
+  },
+  {
+    "id": "east-annual-cost",
+    "metric": "annual_cost",
+    "scope": "east_ferry"
+  }
+]

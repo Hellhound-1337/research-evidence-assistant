@@ -1,0 +1,4 @@
+SOURCE fixture:lab
+Fictional independent inspection lab.
+FACT inspection_interval | east_ferry | 120 minutes
+FACT trial_duration | east_ferry | 40 minutes

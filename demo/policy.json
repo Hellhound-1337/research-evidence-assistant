@@ -1,0 +1,20 @@
+[
+  {
+    "file": "municipal.txt",
+    "id": "fixture:municipal",
+    "publisher": "municipal",
+    "sha256": "1cb40aa4fd271b789836d4b8a01230fd1a16b261f97cd7d5b23844e1b2e891d2"
+  },
+  {
+    "file": "lab.txt",
+    "id": "fixture:lab",
+    "publisher": "lab",
+    "sha256": "677bf8762c7a09ce7a8836dcad198cd3a20aa2868e95886c726e0761a3b5dcff"
+  },
+  {
+    "file": "observer.txt",
+    "id": "fixture:observer",
+    "publisher": "observer",
+    "sha256": "bce3daf442e0d02483d660f0e0d9eb74476ae54f51a17e331d188392a5f07246"
+  }
+]

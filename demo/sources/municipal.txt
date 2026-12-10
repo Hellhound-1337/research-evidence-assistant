@@ -1,0 +1,6 @@
+SOURCE fixture:municipal
+Fictional East Ferry Safety Report, municipal office.
+FACT inspection_interval | east_ferry | 2 hours
+FACT trial_duration | east_ferry | 30 minutes
+FACT daily_capacity | east_ferry | 120 vehicles
+FACT daily_capacity | west_ferry | 400 vehicles

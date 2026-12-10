@@ -1,0 +1,3 @@
+SOURCE fixture:observer
+Fictional public observer notes.
+FACT daily_capacity | west_ferry | 400 vehicles
