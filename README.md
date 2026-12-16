@@ -1,36 +1,30 @@
 # Research Evidence Assistant
 
-Retrieve research metadata but make claim decisions against actual identified excerpts.
+How often should the east ferry be inspected? Compare the supplied passages, then check which claim the evidence supports. A search result can point you to a source. The decision depends on the exact wording and scope.
 
 ## Run locally
 
-Use Python 3.12 and the standard library. Run from this directory. 
+Use Python 3.12 and the standard library. From the repository root, run the offline ferry example.
+
+    python3.12 -B a05.py demo
+
+Here `demo` is a directory containing a source policy, questions and source files. Compare a disagreement with a case where there is too little evidence to answer. For the browser interface, run
 
     python3.12 -B a05.py workspace --port 0
 
-Open the printed loopback URL and stop with Ctrl+C.
+Open the printed local address. Stop with Ctrl+C.
 
-## Demonstration
+## Historical evidence
 
-Run python3.12 -B a05.py demo for an offline example. Conflicting evidence stays unresolved, and insufficient evidence prompts abstention.
+A separate EPA/GPO review matched four historical values, rejected a false source location and withheld a claim about current status. A historical document alone could not support that later claim.
 
-## Where discovery stops and evidence begins
+Crossref and Federal Register metadata aid discovery. The review uses manually mapped passages and checks exact source spans. It neither infers meaning from arbitrary text nor supplies legal advice.
 
-Crossref and Federal Register results route a researcher to potential sources; they have no vote in a claim decision. Verification starts from an identified text passage with an exact source span and the scope packet against which it is being checked. Supporting and conflicting statements are retained as separate outcomes; a current-status claim needs current-status evidence. This distinction avoids treating keywords or a convincing title as authority. The scoped synthesis code uses reviewed claim-to-snippet mappings; it does not infer textual entailment or claim language-model synthesis.
-
-The historical EPA/GPO review matched four scoped values, correctly withheld an answer about current status, and rejected a forged span. Those checks test source identity and applicability, not whether a full regulatory research question has been answered. A next test would freeze independently authored conflicting snippets with scope and date changes, scoring false support separately from appropriate abstention.
-
-**Reproduce:** From a Python 3.12 checkout, run `python3.12 -B a05.py demo` for the bundled offline example, or `python3.12 -B a05.py workspace --port 0` for the local interface. Compare a conflict and an insufficient-evidence case. In the historical EPA review inspect both the excerpt and its publication scope; compare with the current-status request. Ctrl+C stops the workspace. The delivered offline demo is not live synthesis or legal advice.
-
-## Checkout map
+## Source files
 
 - [a05.py](a05.py)
 
-## Visual evidence
-
-No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
-
-[Professional case study: decisions, findings and limits](https://app.notion.com/p/43298b9d18098194aea0f54749a34f4f)
+[View the case study in Notion (access required)](https://app.notion.com/p/43298b9d18098194aea0f54749a34f4f)
 
 ## Sources and redistribution
 
