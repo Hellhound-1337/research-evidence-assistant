@@ -26,9 +26,7 @@ The historical EPA/GPO review matched four scoped values, correctly withheld an 
 
 - [a05.py](a05.py)
 
-## Visual evidence
-
-No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
+## Case study
 
 [Professional case study: decisions, findings and limits](https://app.notion.com/p/43298b9d18098194aea0f54749a34f4f)
 
