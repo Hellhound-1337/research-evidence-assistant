@@ -1,6 +1,6 @@
 # Research Evidence Assistant
 
-Retrieve research metadata but make claim decisions against actual identified excerpts.
+Discovering a paper and establishing what it supports are different tasks. Retrieve research metadata, then make claim decisions against identified source excerpts.
 
 ## Run locally
 
@@ -28,8 +28,8 @@ The historical EPA/GPO review matched four scoped values, correctly withheld an 
 
 ## Case study
 
-[Professional case study: decisions, findings and limits](https://app.notion.com/p/43298b9d18098194aea0f54749a34f4f)
+[Portfolio case index](https://app.notion.com/p/43d98b9d1809817ba545c5c5d28013b0)
 
 ## Sources and redistribution
 
-Private review snapshot; no public distribution license is granted here.
+Portfolio demonstration. Copyright remains with the author; no public reuse license has been granted. See source notices for third-party data.
